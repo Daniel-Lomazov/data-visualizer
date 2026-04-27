@@ -1,7 +1,21 @@
+from __init__ import plot_array, get_array
 
-
-def main():
-    print("Hello, World!")
 
 if __name__ == "__main__":
-    main()
+    n = 50
+    arr = get_array(n)
+    plot_array(arr)
+
+    # plot_array(
+    #     arr,
+    #     normalizer=LogNormalizer(),
+    #     combine_strategy=SaturationStrategy(),
+    # )
+
+    # mapper = ComplexColorMapper(
+    #     normalizer=RationalNormalizer(r0=1.0),
+    #     combine_strategy=ValueStrategy(),
+    # )
+
+    # plotter = ComplexArrayPlotter(mapper)
+    # plotter.compare(arr)
